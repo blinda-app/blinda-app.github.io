@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blinda: termos de uso</title>
+<link rel="icon" type="image/svg+xml" href="../imagens/icone.svg">
+<style>
+  @font-face { font-family: Geist; font-weight: 400; font-display: swap; src: url("../fontes/Geist_400Regular.ttf") format("truetype"); }
+  @font-face { font-family: Geist; font-weight: 600; font-display: swap; src: url("../fontes/Geist_600SemiBold.ttf") format("truetype"); }
+  @font-face { font-family: "Geist Mono"; font-weight: 500; font-display: swap; src: url("../fontes/GeistMono_500Medium.ttf") format("truetype"); }
+  :root { --fundo: #fbfcfe; --superficie: #ffffff; --texto: #0c1222; --suave: #566074; --linha: #e3e8f0; --marca: #2563eb; --marca-suave: #e8effe; --mono: "Geist Mono", ui-monospace, monospace; }
+  @media (prefers-color-scheme: dark) { :root { --fundo: #0a0d14; --superficie: #11151e; --texto: #e9edf5; --suave: #a1aabb; --linha: #222a37; --marca: #5b8cff; --marca-suave: #16213d; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--fundo); color: var(--texto); font: 400 17px/1.7 Geist, system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+  a { color: var(--marca); }
+  :focus-visible { outline: 2px solid var(--marca); outline-offset: 3px; border-radius: 6px; }
+  .topo { position: sticky; top: 0; background: color-mix(in srgb, var(--fundo) 82%, transparent); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-bottom: 1px solid var(--linha); }
+  .topo div { max-width: 1160px; margin: 0 auto; padding: 0 24px; height: 64px; display: flex; align-items: center; justify-content: space-between; }
+  .marca { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--texto); font-weight: 600; font-size: 18px; }
+  .marca img { width: 28px; height: 28px; }
+  .topo .voltar { font-size: 15px; color: var(--suave); text-decoration: none; }
+  main { max-width: 760px; margin: 0 auto; padding: 64px 24px 96px; }
+  .rotulo { font: 500 12.5px/1 var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--marca); }
+  h1 { font-size: clamp(34px, 5vw, 48px); line-height: 1.08; letter-spacing: -.035em; font-weight: 600; margin: 14px 0 10px; }
+  .data { font: 500 13px/1.4 var(--mono); color: var(--suave); margin: 0 0 36px; }
+  .resumo { background: var(--marca-suave); border-radius: 16px; padding: 22px 24px; }
+  .resumo p { margin: 0; }
+  h2 { font-size: 21px; letter-spacing: -.015em; font-weight: 600; margin: 48px 0 10px; }
+  ul { padding-left: 22px; }
+  li { margin: 6px 0; }
+  code { font: 500 14px var(--mono); background: var(--marca-suave); color: var(--marca); padding: 2px 6px; border-radius: 6px; }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 16px; }
+  th, td { text-align: left; vertical-align: top; padding: 12px 10px 12px 0; border-bottom: 1px solid var(--linha); }
+  th { font: 500 12.5px/1.4 var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--suave); }
+  td:first-child { font-weight: 600; white-space: nowrap; padding-right: 18px; }
+  footer { border-top: 1px solid var(--linha); color: var(--suave); font-size: 15px; }
+  footer div { max-width: 1160px; margin: 0 auto; padding: 32px 24px 44px; display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; }
+  footer a { color: inherit; text-decoration: none; }
+  @media (max-width: 600px) { td:first-child { white-space: normal; } }
+</style>
+</head>
+<body>
+<header class="topo"><div><a class="marca" href="../"><img src="../imagens/icone.svg" alt="">Blinda</a><a class="voltar" href="../">Voltar ao site</a></div></header>
+<main>
+  <span class="rotulo">Termos</span>
+  <h1>Termos de uso do Blinda</h1>
+  <p class="data">Em vigor desde 28 de novembro de 2026</p>
+
+  <div class="resumo">
+    <p><strong>Em uma frase:</strong> o Blinda guarda suas senhas só no seu celular, e só você abre o cofre. Por isso, se você esquecer a senha mestra ou perder o celular sem um backup, ninguém consegue recuperar o que estava guardado: nem nós, nem a Google.</p>
+  </div>
+
+  <h2>1. Aceitação</h2>
+  <p>Estes termos valem para o app Blinda (pacote <code>app.blinda</code>) instalado pela Google Play ou pelo arquivo oficial de instalação. Ao instalar ou usar o app, você concorda com eles. Se não concordar, não use o Blinda e desinstale o app.</p>
+
+  <h2>2. O que é o Blinda</h2>
+  <p>O Blinda é um gerenciador de senhas para Android, feito por um desenvolvedor independente. Ele guarda senhas, cartões, documentos, notas e códigos de verificação num cofre criptografado no próprio celular. O app não tem servidor, não pede cadastro e não tem permissão de acesso à internet. O que acontece com os seus dados está explicado na <a href="../politica-de-privacidade/">política de privacidade</a>.</p>
+
+  <h2>3. Quem pode usar</h2>
+  <p>O Blinda é para pessoas com 18 anos ou mais.</p>
+
+  <h2>4. Senha mestra e backup são sua responsabilidade</h2>
+  <ul>
+    <li><strong>Não existe recuperação da senha mestra.</strong> Ela não é guardada em lugar nenhum, e sem ela o cofre não abre. O Blinda não tem "esqueci minha senha".</li>
+    <li><strong>Desinstalar o app apaga o cofre.</strong> Limpar os dados do app, trocar de celular ou restaurar o celular de fábrica também apagam, se não houver backup.</li>
+    <li><strong>Guarde um backup fora do celular.</strong> O arquivo de backup é criptografado com a sua senha mestra e só abre com ela. Onde guardá-lo é escolha sua.</li>
+    <li>Se você ligar a opção de apagar o cofre depois de 10 tentativas erradas, o cofre é apagado sem volta quando isso acontecer.</li>
+  </ul>
+
+  <h2>5. Uso permitido</h2>
+  <p>Use o Blinda para guardar dados seus ou dados que você tem autorização para guardar. Não use o app para atividades ilegais nem para tentar abrir o cofre ou os arquivos de outra pessoa sem autorização.</p>
+
+  <h2>6. Família e compartilhamento</h2>
+  <ul>
+    <li>Você escolhe o que compartilha e com quem. Quem recebe uma senha, por QR Code ou num cofre da Família, pode vê-la e copiá-la.</li>
+    <li>Tirar uma pessoa de um cofre da Família impede que ela receba as próximas mudanças, mas não apaga o que ela já recebeu. Se for preciso, troque as senhas nos sites e apps.</li>
+    <li>Os arquivos da Família são enviados por outros apps que você escolhe (como WhatsApp ou e-mail). O envio é feito por esses apps, com as regras deles.</li>
+  </ul>
+
+  <h2>7. Preenchimento automático</h2>
+  <p>Quando o Blinda preenche um login, confira se o site ou o app é mesmo o que você quer acessar. O Blinda ajuda a evitar sites falsos, mas a decisão de preencher é sua.</p>
+
+  <h2>8. Sem garantia</h2>
+  <p>O Blinda é oferecido como está. Usamos algoritmos atuais e conhecidos (AES-256 e Argon2id) e cuidamos da segurança em cada versão, mas nenhum software é livre de falhas. Não garantimos que o app funcione sem erros em todos os celulares nem que esteja disponível para sempre na Google Play.</p>
+
+  <h2>9. Responsabilidade</h2>
+  <p>Na medida permitida pela lei brasileira, não respondemos por perda de dados causada por esquecimento da senha mestra, falta de backup, perda, roubo ou defeito do celular, desinstalação do app ou uso do app em desacordo com estes termos. Nada nestes termos tira direitos que o Código de Defesa do Consumidor garante a você.</p>
+
+  <h2>10. Planos pagos</h2>
+  <p>O Blinda é gratuito. Se passar a oferecer planos pagos, a compra será feita pela Google Play, com as regras de pagamento, cancelamento e reembolso da Google Play. O que cada plano oferece será mostrado no app antes da compra.</p>
+
+  <h2>11. Atualizações</h2>
+  <p>O app pode mudar, ganhar ou perder recursos a cada versão. Se o Blinda deixar de ser atualizado, o app instalado continua abrindo no seu celular, e os seus backups continuam abrindo nele.</p>
+
+  <h2>12. Mudanças nestes termos</h2>
+  <p>Se estes termos mudarem, a nova versão será publicada neste mesmo endereço, com a data atualizada no topo. Mudanças importantes também serão avisadas nas notas da versão do app.</p>
+
+  <h2>13. Lei aplicável</h2>
+  <p>Estes termos seguem as leis do Brasil. Eventuais conflitos podem ser levados ao foro da sua cidade.</p>
+
+  <h2>14. Contato</h2>
+  <p>Dúvidas sobre estes termos: <a href="mailto:suporte.blinda.app@gmail.com">suporte.blinda.app@gmail.com</a></p>
+</main>
+<footer><div><span>© 2026 Blinda</span><a href="../politica-de-privacidade/">Política de privacidade</a><a href="../ajuda/">Ajuda</a><a href="mailto:suporte.blinda.app@gmail.com">suporte.blinda.app@gmail.com</a></div></footer>
+</body>
+</html>
