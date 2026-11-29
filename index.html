@@ -213,6 +213,20 @@
   @media (prefers-reduced-motion: reduce) {
     *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
   }
+
+  .comparacao.tres .linha-c { grid-template-columns: 1.1fr 1fr 1fr 1.15fr; }
+  .comparacao .outro { color: var(--suave); }
+  .comparacao .icone.s-ok { color: var(--ok); }
+  .comparacao .icone.s-nao { color: var(--nao); }
+  .comparacao .icone.s-parcial { color: var(--suave); }
+  .comparacao .linha-c > div .icone { flex: none; margin-top: 3px; width: 18px; height: 18px; }
+  .so-leitor { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .nota-c { margin: 14px 4px 0; font-size: 14px; color: var(--suave); max-width: 720px; }
+  @media (max-width: 720px) {
+    .comparacao.tres .linha-c { grid-template-columns: 1fr 1fr 1fr; }
+    .comparacao.tres .linha-c > div { padding: 12px 10px; font-size: 14px; flex-direction: column; gap: 6px; }
+    .comparacao.tres .linha-c > .item { grid-column: 1 / -1; padding: 14px 12px 0; font-size: 15px; }
+  }
 </style>
 </head>
 <body>
@@ -220,6 +234,7 @@
   <symbol id="i-wifi-off" viewBox="0 0 24 24"><path d="M12 20h.01"/><path d="M8.5 16.43a5 5 0 0 1 7 0"/><path d="M5 12.86a10 10 0 0 1 5.17-2.69"/><path d="M19 12.86a10 10 0 0 0-2-1.52"/><path d="M2 8.82a15 15 0 0 1 4.18-2.64"/><path d="M22 8.82a15 15 0 0 0-11.29-3.76"/><path d="m2 2 20 20"/></symbol>
   <symbol id="i-cadeado" viewBox="0 0 24 24"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></symbol>
   <symbol id="i-ok" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="i-parcial" viewBox="0 0 24 24"><path d="M6 12h12"/></symbol>
   <symbol id="i-nao" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
   <symbol id="i-mao" viewBox="0 0 24 24"><path d="M4 7V4h3"/><path d="M20 7V4h-3"/><path d="M4 17v3h3"/><path d="M20 17v3h-3"/><path d="M8 12h8"/></symbol>
   <symbol id="i-qr" viewBox="0 0 24 24"><rect width="5" height="5" x="3" y="3" rx="1"/><rect width="5" height="5" x="16" y="3" rx="1"/><rect width="5" height="5" x="3" y="16" rx="1"/><path d="M21 16h-3a2 2 0 0 0-2 2v3"/><path d="M21 21v.01"/><path d="M12 7v3a2 2 0 0 1-2 2H7"/><path d="M3 12h.01"/><path d="M12 3h.01"/><path d="M12 16v.01"/><path d="M16 12h1"/><path d="M21 12v.01"/><path d="M12 21v-1"/></symbol>
@@ -237,6 +252,7 @@
   <div class="largura">
     <a class="marca" href="./"><img src="imagens/icone.svg" alt="">Blinda</a>
     <nav class="menu" aria-label="Seções">
+      <a href="#diferenca">Por que o Blinda</a>
       <a href="#recursos">Recursos</a>
       <a href="#familia">Família</a>
       <a href="#seguranca">Segurança</a>
@@ -275,17 +291,22 @@
   <section id="diferenca">
     <div class="largura">
       <div class="titulo aparece">
-        <span class="rotulo">A diferença</span>
-        <h2>Senha na nuvem é senha em trânsito.</h2>
-        <p>A maioria dos gerenciadores guarda o seu cofre no servidor de uma empresa. O Blinda faz o contrário: o cofre nunca sai do seu celular.</p>
+        <span class="rotulo">Por que o Blinda</span>
+        <h2>O cofre fica com você. Só&nbsp;com&nbsp;você.</h2>
+        <p>Lado a lado com os dois jeitos mais comuns de guardar senhas: salvar no navegador do celular e usar um gerenciador na nuvem.</p>
       </div>
-      <div class="comparacao aparece" role="table" aria-label="Comparação entre um gerenciador na nuvem e o Blinda">
-        <div class="linha-c" role="row"><div role="columnheader"></div><div class="cab" role="columnheader">Gerenciador na nuvem</div><div class="cab blinda" role="columnheader">Blinda</div></div>
-        <div class="linha-c" role="row"><div class="item" role="rowheader">Onde o cofre fica</div><div class="nuvem" role="cell"><svg class="icone" aria-hidden="true"><use href="#i-nao"/></svg>No servidor de uma empresa</div><div class="nosso" role="cell"><svg class="icone" aria-hidden="true"><use href="#i-ok"/></svg>No seu celular</div></div>
-        <div class="linha-c" role="row"><div class="item" role="rowheader">Para começar</div><div class="nuvem" role="cell"><svg class="icone" aria-hidden="true"><use href="#i-nao"/></svg>Conta, e-mail e internet</div><div class="nosso" role="cell"><svg class="icone" aria-hidden="true"><use href="#i-ok"/></svg>Só criar a senha mestra</div></div>
-        <div class="linha-c" role="row"><div class="item" role="rowheader">Se o servidor vazar</div><div class="nuvem" role="cell"><svg class="icone" aria-hidden="true"><use href="#i-nao"/></svg>Cofres de muita gente expostos de uma vez</div><div class="nosso" role="cell"><svg class="icone" aria-hidden="true"><use href="#i-ok"/></svg>Não existe servidor para vazar</div></div>
-        <div class="linha-c" role="row"><div class="item" role="rowheader">Sem sinal ou no avião</div><div class="nuvem" role="cell"><svg class="icone" aria-hidden="true"><use href="#i-nao"/></svg>Depende da cópia que ficou no aparelho</div><div class="nosso" role="cell"><svg class="icone" aria-hidden="true"><use href="#i-ok"/></svg>Funciona igual, sempre</div></div>
+      <div class="comparacao tres aparece" role="table" aria-label="Comparação entre senhas no navegador, um gerenciador na nuvem e o Blinda">
+        <div class="linha-c" role="row"><div role="columnheader"></div><div class="cab" role="columnheader">Navegador</div><div class="cab" role="columnheader">Nuvem</div><div class="cab blinda" role="columnheader">Blinda</div></div>
+        <div class="linha-c" role="row"><div class="item" role="rowheader">Onde ficam as senhas</div><div class="outro" role="cell"><svg class="icone s-nao" aria-hidden="true"><use href="#i-nao"/></svg><span><span class="so-leitor">Não: </span>Na conta da empresa</span></div><div class="outro" role="cell"><svg class="icone s-nao" aria-hidden="true"><use href="#i-nao"/></svg><span><span class="so-leitor">Não: </span>No servidor da empresa</span></div><div class="nosso" role="cell"><svg class="icone s-ok" aria-hidden="true"><use href="#i-ok"/></svg><span><span class="so-leitor">Sim: </span>Só no seu celular</span></div></div>
+        <div class="linha-c" role="row"><div class="item" role="rowheader">Para começar</div><div class="outro" role="cell"><svg class="icone s-nao" aria-hidden="true"><use href="#i-nao"/></svg><span><span class="so-leitor">Não: </span>Conta e internet</span></div><div class="outro" role="cell"><svg class="icone s-nao" aria-hidden="true"><use href="#i-nao"/></svg><span><span class="so-leitor">Não: </span>Conta, e-mail e internet</span></div><div class="nosso" role="cell"><svg class="icone s-ok" aria-hidden="true"><use href="#i-ok"/></svg><span><span class="so-leitor">Sim: </span>Só a senha mestra</span></div></div>
+        <div class="linha-c" role="row"><div class="item" role="rowheader">Se houver um vazamento</div><div class="outro" role="cell"><svg class="icone s-nao" aria-hidden="true"><use href="#i-nao"/></svg><span><span class="so-leitor">Não: </span>Sua conta fica em risco</span></div><div class="outro" role="cell"><svg class="icone s-nao" aria-hidden="true"><use href="#i-nao"/></svg><span><span class="so-leitor">Não: </span>Cofres de muita gente de uma vez</span></div><div class="nosso" role="cell"><svg class="icone s-ok" aria-hidden="true"><use href="#i-ok"/></svg><span><span class="so-leitor">Sim: </span>Não há servidor para vazar</span></div></div>
+        <div class="linha-c" role="row"><div class="item" role="rowheader">Sem sinal ou no avião</div><div class="outro" role="cell"><svg class="icone s-parcial" aria-hidden="true"><use href="#i-parcial"/></svg><span><span class="so-leitor">Em parte: </span>Depende do que ficou salvo</span></div><div class="outro" role="cell"><svg class="icone s-parcial" aria-hidden="true"><use href="#i-parcial"/></svg><span><span class="so-leitor">Em parte: </span>Depende da cópia no aparelho</span></div><div class="nosso" role="cell"><svg class="icone s-ok" aria-hidden="true"><use href="#i-ok"/></svg><span><span class="so-leitor">Sim: </span>Funciona igual</span></div></div>
+        <div class="linha-c" role="row"><div class="item" role="rowheader">Cartões, documentos e senhas físicas</div><div class="outro" role="cell"><svg class="icone s-nao" aria-hidden="true"><use href="#i-nao"/></svg><span><span class="so-leitor">Não: </span>Só senhas de sites</span></div><div class="outro" role="cell"><svg class="icone s-parcial" aria-hidden="true"><use href="#i-parcial"/></svg><span><span class="so-leitor">Em parte: </span>Cartões e notas</span></div><div class="nosso" role="cell"><svg class="icone s-ok" aria-hidden="true"><use href="#i-ok"/></svg><span><span class="so-leitor">Sim: </span>Banco, cartão, RG, CNH, Wi&#8209;Fi, alarme</span></div></div>
+        <div class="linha-c" role="row"><div class="item" role="rowheader">Códigos de duas etapas</div><div class="outro" role="cell"><svg class="icone s-nao" aria-hidden="true"><use href="#i-nao"/></svg><span><span class="so-leitor">Não: </span>Não guarda</span></div><div class="outro" role="cell"><svg class="icone s-parcial" aria-hidden="true"><use href="#i-parcial"/></svg><span><span class="so-leitor">Em parte: </span>Depende do serviço</span></div><div class="nosso" role="cell"><svg class="icone s-ok" aria-hidden="true"><use href="#i-ok"/></svg><span><span class="so-leitor">Sim: </span>Junto da senha</span></div></div>
+        <div class="linha-c" role="row"><div class="item" role="rowheader">Dividir com a família</div><div class="outro" role="cell"><svg class="icone s-parcial" aria-hidden="true"><use href="#i-parcial"/></svg><span><span class="so-leitor">Em parte: </span>Limitado</span></div><div class="outro" role="cell"><svg class="icone s-parcial" aria-hidden="true"><use href="#i-parcial"/></svg><span><span class="so-leitor">Em parte: </span>Pela internet, com conta para cada um</span></div><div class="nosso" role="cell"><svg class="icone s-ok" aria-hidden="true"><use href="#i-ok"/></svg><span><span class="so-leitor">Sim: </span>Frente a frente, sem internet</span></div></div>
+        <div class="linha-c" role="row"><div class="item" role="rowheader">Computador e outros aparelhos</div><div class="outro" role="cell"><svg class="icone s-ok" aria-hidden="true"><use href="#i-ok"/></svg><span><span class="so-leitor">Sim: </span>Sincroniza sozinho</span></div><div class="outro" role="cell"><svg class="icone s-ok" aria-hidden="true"><use href="#i-ok"/></svg><span><span class="so-leitor">Sim: </span>Sincroniza sozinho</span></div><div class="nosso" role="cell"><svg class="icone s-nao" aria-hidden="true"><use href="#i-nao"/></svg><span><span class="so-leitor">Não: </span>Só Android. O backup leva o cofre para outro celular</span></div></div>
       </div>
+      <p class="nota-c aparece">Comparação geral, sem citar serviços: cada um tem as próprias regras. A última linha é a troca que o Blinda faz de propósito: sem servidor, não há sincronização.</p>
     </div>
   </section>
 
