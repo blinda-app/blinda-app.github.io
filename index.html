@@ -227,6 +227,12 @@
     .comparacao.tres .linha-c > div { padding: 12px 10px; font-size: 14px; flex-direction: column; gap: 6px; }
     .comparacao.tres .linha-c > .item { grid-column: 1 / -1; padding: 14px 12px 0; font-size: 15px; }
   }
+  .faixa { padding: 88px 0 0; text-align: center; }
+  .faixa p { margin: 0 auto; max-width: 920px; font-size: clamp(30px, 4.8vw, 56px); line-height: 1.08; letter-spacing: -.035em; font-weight: 600; }
+  .faixa em, .titulo h2 em { font-style: normal; color: var(--marca); }
+  .titulo.centro { text-align: center; margin-left: auto; margin-right: auto; max-width: 760px; }
+  .titulo.centro h2 { font-size: clamp(34px, 4.8vw, 56px); }
+  @media (max-width: 760px) { .faixa { padding-top: 64px; } }
 </style>
 </head>
 <body>
@@ -288,6 +294,9 @@
     </div>
   </div>
 
+  <!-- Frase de destaque: a dor (esquecer senhas) e a resposta, sem prometer o que não existe (a senha mestra não tem recuperação). -->
+  <div class="faixa aparece"><div class="largura"><p>Lembre de uma senha só.<br><em>O&nbsp;Blinda lembra o resto.</em></p></div></div>
+
   <section id="diferenca">
     <div class="largura">
       <div class="titulo aparece">
@@ -312,9 +321,9 @@
 
   <section id="recursos" style="padding-top: 0">
     <div class="largura">
-      <div class="titulo aparece">
+      <div class="titulo centro aparece">
         <span class="rotulo">Recursos</span>
-        <h2>Tudo que você vive esquecendo, num lugar só.</h2>
+        <h2>Tudo que você vive esquecendo, <em>num lugar só.</em></h2>
         <p>Senhas de sites e apps, cartões, documentos, Wi-Fi e até a senha do alarme de casa.</p>
       </div>
       <div class="mosaico">
